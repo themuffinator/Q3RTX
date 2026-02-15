@@ -328,7 +328,7 @@ if is_windows
     cc.find_library('ws2_32', required: true),
   ]
 else
-  engine_deps += dependency('sdl2', required: true)
+  engine_deps += dependency('sdl3', required: true)
   libm = cc.find_library('m', required: false)
   if libm.found()
     engine_deps += libm

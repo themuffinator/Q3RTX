@@ -216,7 +216,7 @@ def is_local_windows_dependency(dep: str) -> bool:
     dep_l = dep.lower()
     if dep_l in WINDOWS_SYSTEM_DLLS:
         return False
-    return dep_l.startswith("q3rtx_") or dep_l.startswith("sdl2") or dep_l.startswith("vulkan")
+    return dep_l.startswith("q3rtx_") or dep_l.startswith("sdl3") or dep_l.startswith("vulkan")
 
 
 def stage_copy(src: Path, output_dir: Path, copied: Dict[str, str]) -> Path:

@@ -79,7 +79,7 @@ Output binaries:
 
 ### Linux (GCC/Clang + Ninja)
 
-Install build dependencies (`meson`, `ninja`, `python3`, `sdl2`, and optional `libcurl`).
+Install build dependencies (`meson`, `ninja`, `python3`, `sdl3`, and optional `libcurl`).
 
 Release:
 
@@ -104,7 +104,7 @@ Output binaries:
 
 ### macOS (Clang + Ninja)
 
-Install build dependencies (`meson`, `ninja`, `python3`, `sdl2`, and optional `curl` via Homebrew or system packages).
+Install build dependencies (`meson`, `ninja`, `python3`, `sdl3`, and optional `curl` via Homebrew or system packages).
 
 Release:
 
