@@ -33,6 +33,10 @@ on:
       - "doc/rtx-renderer-implementation-plan.md"
   workflow_dispatch:
 
+concurrency:
+  group: ci-rtx-meson-hardening-${{ github.event_name }}-${{ (github.event_name == 'pull_request' || (github.event_name == 'push' && github.ref_type == 'branch')) && github.ref || github.run_id }}
+  cancel-in-progress: true
+
 jobs:
   meson-build-package:
     name: meson-${{ matrix.os_id }}-${{ matrix.buildtype }}
